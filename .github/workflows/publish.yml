@@ -18,19 +18,19 @@ jobs:
     environment: release
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4.4.0
         with:
           # This is critical to have in the publish step, because otherwise the
           # Bible data will not be included in the published npm tarball
           submodules: recursive
 
       - name: Install pnpm
-        uses: pnpm/action-setup@v6
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 12
 
       - name: Install Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v6.5.0
         with:
           node-version: 24.x
           registry-url: 'https://registry.npmjs.org'
